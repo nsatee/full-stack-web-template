@@ -5,7 +5,7 @@ import * as React from "react";
 import { DefaultCatchBoundary } from "~/components/default-catch-boundary";
 import { NotFound } from "~/components/not-found";
 import appCss from "~/styles/app.css?url";
-import { seo } from "~/utils/seo";
+import { seo } from "~/utils/commons/seo";
 
 export const Route = createRootRoute({
   head: () => ({
